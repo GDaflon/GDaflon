@@ -11,6 +11,7 @@ Gosto de entender o problema antes de pensar na solução. Uso IA no dia a dia p
 | Projeto | O que é | Stack |
 | --- | --- | --- |
 | [**Agenda Pilates**](https://github.com/GDaflon/agenda-pilates-ia) | Agenda digital com assistente de IA para um estúdio de pilates, em produção e usada todos os dias pela equipe | Next.js · Supabase · Claude API |
+| [**NeonNether**](https://github.com/GDaflon/neonnether-releases/releases/latest) | Jogo de sobrevivência em pixel art para até 4 jogadores, no mesmo computador ou online, para macOS e Windows. O código é privado; os pacotes para jogar são públicos | Godot · GDScript · Python |
 | [**RuneShell**](https://github.com/GDaflon/runeshell) | Jogo educacional no navegador em que comandos de Linux são feitiços: quem nunca usou o terminal aprende resolvendo missões, não decorando comandos | TypeScript · Phaser · xterm.js |
 | [**Cargas de CEP automatizadas**](https://github.com/GDaflon/cep-no-piloto-automatico) | Estudo de caso: rotina que aplica, audita contra a fonte, exporta e publica a base de CEPs sozinha, e para quando algo não fecha | Shell · Git · IA (Claude e Codex) |
 | [**Lost in the Waves**](https://github.com/GDaflon/lost-in-the-waves) | Jogo retrô de surfe, trabalho de Programação Orientada a Objetos | Java Swing · MVC |
@@ -23,7 +24,7 @@ No trabalho, também uso IA em automações de processos, com backup, auditoria 
 
 ## Ferramentas
 
-`Next.js` `Supabase` `TypeScript` `Phaser` `Python` `SQL` `PostgreSQL` `Oracle` `Java` `Pandas` `Plotly` `Streamlit` `SQLAlchemy` `Git` `Docker` `Shell Script` `Bash` `awk` `Linux` `Mermaid` `Claude Code` `Codex`
+`Next.js` `Supabase` `TypeScript` `Phaser` `Godot` `GDScript` `Python` `SQL` `PostgreSQL` `Oracle` `Java` `Pandas` `Plotly` `Streamlit` `SQLAlchemy` `Git` `Docker` `Shell Script` `Bash` `awk` `Linux` `Mermaid` `Claude Code` `Codex`
 
 ## Contato
 
